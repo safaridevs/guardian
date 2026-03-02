@@ -1,0 +1,11 @@
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\bin\Release\net9.0\Guardian.Shared.deps.json
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\bin\Release\net9.0\Guardian.Shared.dll
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\bin\Release\net9.0\Guardian.Shared.pdb
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\obj\Release\net9.0\Guardian.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\obj\Release\net9.0\Guardian.Shared.AssemblyInfoInputs.cache
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\obj\Release\net9.0\Guardian.Shared.AssemblyInfo.cs
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\obj\Release\net9.0\Guardian.Shared.csproj.CoreCompileInputs.cache
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\obj\Release\net9.0\Guardian.Shared.dll
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\obj\Release\net9.0\refint\Guardian.Shared.dll
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\obj\Release\net9.0\Guardian.Shared.pdb
+C:\Users\jkosgei\Documents\GuardianDNS\src\Guardian.Shared\obj\Release\net9.0\ref\Guardian.Shared.dll

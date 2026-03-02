@@ -1,0 +1,7 @@
+c:\Users\jkosgei\Documents\GuardianDNS\publish\tray\Guardian.Tray.exe
+c:\Users\jkosgei\Documents\GuardianDNS\publish\tray\Guardian.Tray.dll
+c:\Users\jkosgei\Documents\GuardianDNS\publish\tray\Guardian.Tray.deps.json
+c:\Users\jkosgei\Documents\GuardianDNS\publish\tray\Guardian.Tray.runtimeconfig.json
+c:\Users\jkosgei\Documents\GuardianDNS\publish\tray\Guardian.Tray.pdb
+c:\Users\jkosgei\Documents\GuardianDNS\publish\tray\Guardian.Shared.dll
+c:\Users\jkosgei\Documents\GuardianDNS\publish\tray\Guardian.Shared.pdb

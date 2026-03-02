@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TRQzB7bGy5s=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jkosgei\\Documents\\GuardianDNS\\src\\Guardian.Tray\\Guardian.Tray.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jkosgei\\.nuget\\packages\\microsoft.visualbasic\\10.3.0\\microsoft.visualbasic.10.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}
